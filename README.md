@@ -15,7 +15,7 @@ I'm a passionate Computer Science student at <b>VVIT</b> with a CGPA of <b>8.50<
 ---
 ## 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆
 
-I'm a passionate **Computer Science and Engineering** student at **Vasireddy Venkatadri Institute of Technology (VVIT)** with a CGPA of **8.70**.
+I'm a passionate **Computer Science and Engineering** student at **Vasireddy Venkatadri Institute of Technology (VVIT)** with a CGPA of **8.50**.
 
 I enjoy designing and developing scalable software solutions using **Java, Python, JavaScript, React, Node.js, Express.js, MySQL, and MongoDB**. I'm passionate about writing clean, efficient, and maintainable code while building applications that solve real-world problems.
 
