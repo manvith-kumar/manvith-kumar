@@ -9,7 +9,7 @@ Software Development Engineer (SDE) Aspirant • Full Stack Developer • Comput
 </h3>
 
 <p align="center">
-I'm a passionate Computer Science student at <b>VVIT</b> with a CGPA of <b>8.70</b>, passionate about building scalable software and solving real-world problems through technology.
+I'm a passionate Computer Science student at <b>VVIT</b> with a CGPA of <b>8.50</b>, passionate about building scalable software and solving real-world problems through technology.
 </p>
 
 ---
